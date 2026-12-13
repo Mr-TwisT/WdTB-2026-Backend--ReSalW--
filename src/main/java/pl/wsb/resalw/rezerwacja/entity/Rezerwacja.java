@@ -84,4 +84,15 @@ public class Rezerwacja {
     public Klient getKlient() {
         return klient;
     }
+
+    public void aktualizuj(LocalDate dataRezerwacji, LocalTime godzinaOd, LocalTime godzinaDo,
+                           StatusRezerwacji status, String cel, Sala sala, Klient klient) {
+        this.dataRezerwacji = dataRezerwacji;
+        this.godzinaOd = godzinaOd;
+        this.godzinaDo = godzinaDo;
+        this.status = status;
+        this.cel = cel;
+        this.sala = sala;
+        this.klient = klient;
+    }
 }
